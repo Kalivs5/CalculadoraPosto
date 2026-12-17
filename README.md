@@ -21,4 +21,4 @@ Este projeto utiliza uma licença **Source-Available** (código público para co
 - **Permitido gratuitamente:** visualizar, ler, estudar e executar sem modificações para uso pessoal ou educacional não comercial, mantendo os créditos ao autor.
 - **Exige licença paga / autorização prévia:** alterar para redistribuir, replicar como produto/serviço próprio ou usar comercialmente.
 
-Para adquirir uma licença comercial ou solicitar autorização, entre em contato: **Victor Sales** (`victor.g.sales99@gmail.com`). Veja os termos completos no arquivo [LICENSE](LICENSE).
+Para adquirir uma licença comercial ou solicitar autorização, entre em contato: **Victor Sales** (`victorgs@tuta.io`). Veja os termos completos no arquivo [LICENSE](LICENSE).
