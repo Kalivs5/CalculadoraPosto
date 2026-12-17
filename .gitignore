@@ -1,0 +1,25 @@
+﻿# Build e empacotamento
+build/
+dist/
+installer_out/
+*.spec
+
+# Dados locais gerados em runtime
+precos_posto.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Ambiente e editores
+.env
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.DS_Store
+Thumbs.db
